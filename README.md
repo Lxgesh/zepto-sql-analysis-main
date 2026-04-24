@@ -87,8 +87,4 @@ HOW TO RUN?
 
 
 
-📬 Author
-JOTHIKA V 
-EAGER TO LEARN  
-
 
